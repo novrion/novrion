@@ -1,5 +1,5 @@
 Engineering Mathematics @ **KTH Royal Institute of Technology**  
-Full Stack AI Developer @ **Lawline**  
+Software Engineer @ **Lawline**  
 Developer @ **KTH AI Society**  
 
 | Project | Description |
